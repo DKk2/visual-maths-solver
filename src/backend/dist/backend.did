@@ -1,0 +1,34 @@
+type UserProfile = 
+ record {
+   displayName: text;
+   solveCount: nat;
+ };
+type SolveRecord = 
+ record {
+   equation: text;
+   result: text;
+   timestamp: int;
+   topic: text;
+ };
+type LeaderboardEntry = 
+ record {
+   displayName: text;
+   "principal": principal;
+   solveCount: nat;
+ };
+service : {
+  getHistory: (user: principal) -> (vec SolveRecord) query;
+  getLeaderboard: () -> (vec LeaderboardEntry) query;
+  getUserProfile: (user: principal) -> (opt UserProfile) query;
+  recordSolve: (topic: text, equation: text, result: text) -> ();
+  setDisplayName: (name: text) -> ();
+  solveAP: (firstTerm: float64, commonDiff: float64, n: nat) -> (text);
+  solveAlgebra: (equation: text, variable: text) -> (text);
+  solveGP: (firstTerm: float64, commonRatio: float64, n: nat) -> (text);
+  solveProbability: (favorable: float64, total: float64, eventName: text) ->
+   (text);
+  solveQuadratic: (a: float64, b: float64, c: float64) -> (text);
+  solveRelationsAndFunctions: (points: text, funcExpr: text) -> (text);
+  solveSetTheory: (setA: text, setB: text, operation: text) -> (text);
+  solveTrigonometry: ("func": text, angle: float64, unit: text) -> (text);
+}

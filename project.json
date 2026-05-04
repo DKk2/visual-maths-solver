@@ -1,0 +1,25 @@
+{
+  "overview": "Visual Maths Solver is an interactive math equation solver for students covering 7 core topics: algebra, quadratic equations, AP/GP progressions, trigonometry, relations and functions, set theory, and probability. It provides step-by-step solutions with visualizations, user profiles, solve history, and a leaderboard.",
+  "features": [
+    "Step-by-step equation solving for 7 math topics",
+    "Interactive visualizations with charts and graphs",
+    "KaTeX math rendering for clear equation display",
+    "User profiles with display name and solve count",
+    "Solve history with topic filtering (most recent 20)",
+    "Top 5 leaderboard by equations solved",
+    "Free use for unauthenticated users",
+    "Internet Identity login for personal features",
+    "Light mode default with dark mode toggle"
+  ],
+  "category": "education",
+  "tags": [
+    "math",
+    "education",
+    "equations",
+    "solver",
+    "algebra",
+    "visualization",
+    "students"
+  ],
+  "last_updated": "2026-05-04T04:02:06.109Z"
+}
